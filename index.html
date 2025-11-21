@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><nav>
+    <a href="#about">关于我</a>
+    <a href="#video">视频</a>
+    <a href="#messages">留言板</a>
+</nav>
+
+        <h1>欢迎来到我的个人网站</h1>
+        <p>这是我的照片、视频和互动空间</p>
+    </header>
+
+    <section id="about">
+        <h2>关于我</h2>
+        <img src="myphoto.jpg" alt="我的照片" width="200">
+        <p>大家好，我是李司令，我喜欢编程、学习新东西，也希望和大家交流。</p>
+    </section>
+
+    <section id="video">
+        <h2>我的视频</h2>
+        <video controls width="320">
+            <source src="myvideo.mp4" type="video/mp4">
+            你的浏览器不支持视频播放。
+        </video>
+    </section>
+
+    <section id="messages">
+        <h2>留言板</h2>
+        <div id="message-list"></div>
+
+        <input type="text" id="message-input" placeholder="输入留言内容">
+        <button onclick="addMessage()">发送</button>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
