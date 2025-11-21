@@ -1,0 +1,146 @@
+/* 全局样式 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    /* 背景渐变色 */
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    color: #333;
+    transition: background 0.5s ease;
+}
+
+
+/* 标题样式 */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    background: #4a90e2;
+    color: white;
+    padding: 20px 0;
+    border-radius: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* 导航菜单 */
+nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4a90e2;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #1d5bbf;
+}
+
+/* 版块样式 */
+section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+/* 图片和视频 */
+img {
+    display: block;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+video {
+    display: block;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* 留言板 */
+#messages p {
+    background: #e9f1ff;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px 0;
+    position: relative;
+}
+
+.delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 2px 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* 输入框和按钮 */
+#message-input {
+    padding: 8px;
+    width: 70%;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}button:hover {
+    background: #1d5bbf;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}button:hover {
+    background: #1d5bbf;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
+
+button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d5bbf;
+}
+/* 图片和视频淡入动画 */
+img, video {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
